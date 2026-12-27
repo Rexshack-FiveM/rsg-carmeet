@@ -207,6 +207,7 @@ end)
 -- /meetleave: on foot, from anywhere inside.
 on('leave', function(src)
     if not M.zone(src) or core:IsDead(src) ~= false then return fail('err_not_inside') end
+    if M.unfit(src) then return fail('err_now') end -- it would take a cuffed player away from the police
     if M.driven(src) ~= nil then return fail('err_on_foot') end
     M.quit(src, 'out_left')
     M.grace(src)

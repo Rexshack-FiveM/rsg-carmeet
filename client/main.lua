@@ -247,10 +247,11 @@ CreateThread(function()
         end
     end
 end)
+local FIGHT = { 24, 25, 69, 70, 92, 114, 140, 141, 142, 257, 263, 264 } -- shooting and hitting
 CreateThread(function()
     while true do
         if M.zone == 'hall' then
-            for _, c in ipairs({ 24, 25, 69, 70, 92, 114, 140, 141, 142, 257, 263, 264 }) do DisableControlAction(0, c, true) end
+            for _, c in ipairs(FIGHT) do DisableControlAction(0, c, true) end
             DisablePlayerFiring(PlayerId(), true)
             Wait(0)
         else Wait(500) end

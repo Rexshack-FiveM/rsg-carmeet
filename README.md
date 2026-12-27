@@ -48,6 +48,9 @@ Nothing has been tested in game yet. See "To check in game" in DOCS.md.
 ## Discord log
 Channel `carmeet`: `set rsg_webhook_carmeet "https://discord.com/api/webhooks/..."` in server.cfg (or the default `set rsg_webhook`). Logged: new members, cars of the night, races with a stake, track records and the staff command (`Config.LogMembers`, `LogWinners`, `LogStakes`, `LogRecords`, `LogAdmin`).
 
+## 1.0.1: fixes
+`/meetleave` does not work for a cuffed or jailed player, who could use it to get away from the police. A car on show that ends up outside the hall is unlocked again.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

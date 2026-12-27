@@ -188,7 +188,7 @@ function M.showTick()
     local now, changed = os.time(), false
     for i, c in pairs(shown) do
         if not alive(c) or not InBox(GetEntityCoords(c.ent), Places.hall) then
-            shown[i] = nil
+            release(i) -- a car that is somewhere else is not left locked
             changed = true
         elseif c.hood and now >= c.hood then c.hood, changed = nil, true end
     end

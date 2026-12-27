@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-carmeet'
 author 'RexShack'
-version '1.0.0'
+version '1.0.1'
 repository 'https://github.com/Rexshack-FiveM/rsg-carmeet'
 description 'RSG car meet for FiveM for GTA V Enhanced: show your car, vote for the best one, and race on the test track'
 shared_scripts { '@rsg-core/shared/locale.lua', '@rsg-core/shared/callback.lua', 'shared/config.lua', 'shared/places.lua' }

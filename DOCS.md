@@ -30,7 +30,7 @@
 - One vote for each person (licence), not for each character. A win against your own second character does not count, and neither do staff tests.
 - Only the owner's own car from rsg-dealership can be on show. It is locked by the server and does not go through a door.
 - A test car is taken back when it leaves the track, when its driver leaves, or after a minute without a driver.
-- Dead, cuffed or jailed players cannot go in or race. Going out is always possible for a living player.
+- Dead, cuffed or jailed players cannot go in or race. Going out through a door is always possible for a living player; `/meetleave` is not for cuffed or jailed players.
 
 ## Money
 | Reason | What |
@@ -69,6 +69,9 @@ Hao's Special Works, drift races, the scramble, the street races and private tak
 
 ## Discord log
 Channel `carmeet` (`set rsg_webhook_carmeet`). Events: `member`, `winner`, `stake`, `record`, `admin`. Switches: `Config.LogMembers`, `LogWinners`, `LogStakes`, `LogRecords`, `LogAdmin`.
+
+## 1.0.1: fixes
+`/meetleave` does not work for a cuffed or jailed player, who could use it to get away from the police. A car on show that ends up outside the hall is unlocked again.
 
 ## Support
 - https://buymeacoffee.com/rexshack
